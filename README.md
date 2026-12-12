@@ -97,6 +97,8 @@ index.html
 ## OUTPUT
 <img width="893" height="553" alt="image" src="https://github.com/user-attachments/assets/79ed9296-4997-451a-bd09-f911e3ba512e" />
 
+<img width="882" height="576" alt="image" src="https://github.com/user-attachments/assets/1b3d59f8-1018-4677-9d64-b8e9b9d77bbd" />
+
 
 
 ## Result
